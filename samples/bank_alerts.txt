@@ -1,0 +1,21 @@
+# Sample multi-bank, UPI, and card alerts for testing SMS Expense Tracker
+# Lines beginning with '#' and blank lines are ignored during batch ingestion.
+
+Credited INR 85,000.00 Salary to SBI A/c XX7890 on 01-Dec-2026 Ref NEFT20261201
+INR 1,249.50 spent on HDFC Card **4821 at SWIGGY on 05-Dec-2026
+Debited Rs.450.00 from A/c XX9012 to VPA amazon@apl Ref 6341 on 06-Dec-2026
+Rs 320.00 paid to ZOMATO via PhonePe UPI Ref No 432198765432 on 02/12/2026
+ICICI Bank Acct XX1234 debited for Rs 1,899.00 on 03-12-2026; BLINKIT credited. UPI:432100998877
+Sent Rs.680.00 from Kotak Bank AC X5678 to VPA uberindia@hdfcbank on 04-12-2026. UPI Ref 433912341234
+Paid ₹285.00 to STARBUCKS INDIA via Google Pay UPI Ref 433811223344 on 06-Dec-2026
+Rs 1,499.00 debited from Axis Bank A/c XX3310 for AIRTEL FIBER BROADBAND on 07-Dec-2026 Ref 88120045
+INR 649.00 spent on HDFC Card **4821 at NETFLIX.COM on 08-Dec-2026
+INR 920.00 spent on ICICI Card **5540 at APOLLO PHARMACY on 09-Dec-2026
+Rs.750.00 paid to BOOKMYSHOW via Paytm UPI Ref 9912345678 on 10-Dec-2026
+Refund of INR 599.00 from FLIPKART credited to HDFC Card xx4821 on 11-Dec-2026
+INR 2,350.00 spent on SBI Card **8812 at BIGBASKET on 12-Dec-2026
+INR 1,500.00 debited from A/c XX9012 to VPA rahul.sharma@okicici Ref 77441122 on 13-Dec-2026
+Your Chase Visa ending 1122 was charged $42.80 at WHOLE FOODS on 2026-12-14
+Spent USD 15.99 on Amex Card ending 3001 at SPOTIFY on Dec 15, 2026
+EUR 68.40 debited from Revolut account ending 4455 at CARREFOUR PARIS on 2026-12-16
+GBP 34.50 spent at TESCO STORES with Monzo card **9910 on 2026-12-17
